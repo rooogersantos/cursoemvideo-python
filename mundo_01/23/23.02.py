@@ -1,3 +1,5 @@
+# Faça um programa que leia um número de 0 a 9999 e mostre na tela cada um dos dígitos separados.
+
 numero2 = int(input('Digite un número de 0 a 9999: '))
 
 u = numero2 // 1 % 10

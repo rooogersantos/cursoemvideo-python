@@ -1,3 +1,9 @@
+# 26. Faça um programa que leia uma frase pelo teclado e mostre:
+
+# Quantas vezes aparece a letra 'a';
+# Em que posição ela aparece pela primeira vez;
+# Em que posição ela aparece pela última vez.
+
 frase4 = input('Escreva uma frase qualquer: ').upper().strip()
 print()
 
