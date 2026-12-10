@@ -1,3 +1,5 @@
+# Conversor de Temperaturas
+
 print('Qual a escala da temperatura?')
 escala = input('Digite "C" para Celsius(ºC) ou "F" para Fahrenheit(ºF): ').upper()
 
