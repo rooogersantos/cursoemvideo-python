@@ -1,3 +1,5 @@
+#31. Desenvolva um programa que pergunte a distância de uma viagem em km. Calcule o preço da passagem, cobrando RS0,50 por km para viagens de até 200km e RS0,45 para viagens mais longas.
+
 distancia_viagem = float(input('Digite a distância da viagem em km: '))
 print()
 

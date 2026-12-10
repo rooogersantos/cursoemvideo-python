@@ -1,3 +1,5 @@
+# Faça um programa que leia um ano qualquer e mostre se ele é bissexto.
+
 from datetime import date
 
 ano2 = int(input('Digite um ano ou digite 0 para analizar o ano atual: '))

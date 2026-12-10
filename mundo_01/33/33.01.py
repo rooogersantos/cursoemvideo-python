@@ -1,3 +1,5 @@
+# Faça um programa que leia três números e mostre qual é o maior e qual é o menor.
+
 print('Digite três números:')
 num1 = float(input('Primeiro número: '))
 num2 = float(input('Segundo número: '))
