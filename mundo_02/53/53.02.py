@@ -1,3 +1,5 @@
+# Crie um programa que leia uma frase qualquer e diga se ela é um palíndromo, desconsiderando os espaços.
+
 frase3 = input('Digite uma frase: ').upper().strip()
 palavras = frase3.split()
 junto = ''.join(palavras)

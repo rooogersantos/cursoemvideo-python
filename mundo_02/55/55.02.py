@@ -1,3 +1,5 @@
+# Faça um programa que leia o peso de cinco pessoas. No final mostre qual foi o maior e o menor peso lidos.
+
 maior_peso2 = 0
 menor_peso2 = 0
 

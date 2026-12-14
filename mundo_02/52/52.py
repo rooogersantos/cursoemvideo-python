@@ -1,3 +1,5 @@
+# Faça um programa que leia um número e diga se ele é primo
+
 num2 = int(input('Digite um número: '))
 while num2 == 0 or num2 < 0:
     num2 = int(input('Número inválido. Digite outro número: '))
