@@ -1,3 +1,13 @@
+# Crie um programa que leia dois valores e mostre na tela o seguinte menu:
+
+# [1] somar
+# [2] multiplicar
+# [3] maior
+# [4] novos números
+# [5] sair do programa
+
+# Seu programa deverá realizar a operação solicitada em cada case.
+
 print('Digite dois valores:')
 valor1 = float(input('Primeiro valor: '))
 valor2 = float(input('Segundo valor: '))
