@@ -1,3 +1,5 @@
+# Crie um programa que faça o computador jogar Jokenpô com você (oi?)
+
 import random
 from time import sleep
 

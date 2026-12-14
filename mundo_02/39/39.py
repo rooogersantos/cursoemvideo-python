@@ -1,3 +1,10 @@
+# Faça um programa que leia o ano de nascimento de um jovem e informa, de acordo com a sua idade:
+
+# Se ele ainda vai se alistar ao serviço militar
+# Se já é a hora de se alistar
+# Se já passou do tempo do alistamento.
+# Seu programa também deverá mostrar o tempo que falta ou que passou do prazo.
+
 from datetime import date
 
 ano_nascimento = int(input('Informe seu ano de nascimento: '))

@@ -1,10 +1,17 @@
+# Elabore um programa que calcule o valor a ser pago por um produto, considerando o seu preço normal e a condição de pagamento:
+
+# A vista dinheiro/cheque: 10% de desconto
+# A vista no cartão: 5% de desconto
+# Em até 2x no cartão: preço normal
+# Em até 3x ou mais no cartão: 20% de juros
+
 valor_produto = float(input('Informe o valor do produto: R$'))
 forma_pagamento = input('''Digite o número correspondente à forma de pagamento:
 
   1 - Dinheiro/cheque
   2 - A vista no cartão
   3 - Cartão 2x
-  4 - Cartão 3x\n''')
+  4 - Cartão 3x ou mais\n''')
 
 while forma_pagamento not in ['1', '2', '3', '4']:
    print('Opção INVÁLIDA!')

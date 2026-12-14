@@ -1,3 +1,9 @@
+# Escreva um programa que leia um número inteiro qualquer e peça para o usuário escolher qual será a base de conversão.
+
+# Binário
+# Octal
+# Hexadecimal
+
 numero_decimal2 = int(input('Digite um número inteiro qualquer: '))
 print()
 
