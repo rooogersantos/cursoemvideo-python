@@ -1,3 +1,5 @@
+# Crie um programa que simule o funcionamento de um caixa eletrônico. No início, pergunte ao usuário qual será o valor a ser sacado (número inteiro) e o programa vai informar quantas cédulas de cada valor serão entregues. OBS: Considere que o caixa possui cédulas de RS50,00, RS20,00, RS10,00 e RS2,00.
+
 while True:
 
     print('=' * 50)
